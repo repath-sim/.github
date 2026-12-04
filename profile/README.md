@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/repath-sim/repath/main/brand/logo/repath-logo.svg">
-    <img alt="repath" src="https://raw.githubusercontent.com/repath-sim/repath/main/brand/logo/repath-logo-day.svg" height="72">
+    <source media="(prefers-color-scheme: dark)" srcset="./repath-logo.svg">
+    <img alt="repath" src="./repath-logo-day.svg" height="72">
   </picture>
 </p>
 
